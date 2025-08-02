@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Class Section</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+  <style>
+    h1 {
+      text-align: center;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    .row {
+      display: flex;
+      justify-content: center;
+    }
+
+    .col-Cats {
+      background-color: rgb(23, 49, 153);
+      font-size: 20px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      color: white;
+      margin: 10px;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .col-Dogs {
+      background-color: turquoise;
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      font-size: 20px;
+      color: rgb(17, 66, 60);
+      margin: 10px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .col-Parrots {
+      background-color: rgb(47, 107, 107);
+      font-size: 20px;
+      font-family: 'Lucida Console', 'Courier New', monospace;
+      color: rgb(1, 165, 165);
+      margin: 10px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .col-Hamsters {
+      background-color: rgb(33, 145, 196);
+      font-size: 20px;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      color: rgb(5, 212, 212);
+      margin: 10px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .decorated::before {
+      content: "🐾";
+      color: blue;
+      font-size: 60px;
+      margin-right: 8px;
+    }
+
+    .decorated::after {
+      content: "🐾";
+      color: blue;
+      font-size: 60px;
+      margin-left: 8px;
+    }
+
+    body {
+      background-color: rgb(154, 203, 208);
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+
+<body>
+  <h1 class="decorated">Most Popular House Pets</h1>
+  <div class="container">
+    <div class="row">
+      <div class="col-Cats">
+        Cats
+        <br>
+        <audio id="catAudio" src="mixkit-sweet-kitty-meow-93.wav"></audio>
+        <button onclick="document.getElementById('catAudio').play()" style="margin-top: 10px; padding: 5px 10px; background-color: white; color: rgb(23, 49, 153); border: none; border-radius: 5px; cursor: pointer;">🔊 Play Meow</button>
+      </div>
+
+      <div class="col-Dogs">
+        Dogs
+        <br>
+        <audio id="dogAudio" src="mixkit-dog-barking-twice-1.wav"></audio>
+        <button onclick="document.getElementById('dogAudio').play()" style="margin-top: 10px; padding: 5px 10px; background-color: white; color: rgb(17, 66, 60); border: none; border-radius: 5px; cursor: pointer;">🔊 Play Bark</button>
+      </div>
+      <div class="col-Parrots">
+        Parrots
+        <br>
+        <audio id="parrotAudio" src="c:\Users\hanna\OneDrive\Desktop\After class projects\mixkit-forest-birds-singing-1212.wav"></audio>
+        <button onclick="document.getElementById('parrotAudio').play()" style="margin-top: 10px; padding: 5px 10px; background-color: white; color: rgb(1, 165, 165); border: none; border-radius: 5px; cursor: pointer;">🔊 Play Squawk</button>
+      </div>
+      <div class="col-Hamsters">
+        Hamsters
+        <br>
+        <audio id="mouseAudio" src="c:\Users\hanna\OneDrive\Desktop\After class projects\mouse-36220.mp3"></audio>
+        <button onclick="document.getElementById('mouseAudio').play()" style="margin-top: 10px; padding: 5px 10px; background-color: white; color: rgb(5, 212, 212); border: none; border-radius: 5px; cursor: pointer;">🔊 Play Squeak</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
